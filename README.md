@@ -1,0 +1,1 @@
+# Efficient Training For Ternary Vision Transformers
